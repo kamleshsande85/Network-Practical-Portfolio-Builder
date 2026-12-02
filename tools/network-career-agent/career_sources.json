@@ -1,0 +1,506 @@
+[
+  {
+    "name": "NTT DATA",
+    "url": "https://careers.nttdata.com/global/en",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "NTT DATA Group",
+    "url": "https://www.nttdata.com/global/en/",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Microland",
+    "url": "https://www.microland.com/careers",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Kyndryl",
+    "url": "https://www.kyndryl.com/in/en/careers",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Inspirisys",
+    "url": "https://www.inspirisys.com/career",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Progressive Infotech",
+    "url": "https://www.progressive.in/careers",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Tata Communications",
+    "url": "https://jobs.tatacommunications.com/home",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Reliance Jio",
+    "url": "https://careers.jio.com/",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Sify",
+    "url": "https://sifycareer.tallite.com/jobs",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Excitel Jobs",
+    "url": "https://www.excitel.com/job-openings/",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Excitel Careers",
+    "url": "https://www.excitel.com/careers/",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "ACT Fibernet",
+    "url": "https://www.actcorp.in/careers",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Cisco",
+    "url": "https://careers.cisco.com/global/en/home",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "HPE / Juniper Networking",
+    "url": "https://careers.hpe.com/juniper",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Oracle Cloud Candidate Portal",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Arista Networks",
+    "url": "https://www.arista.com/en/careers",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "NETGEAR India",
+    "url": "https://www.netgear.com/in/about/careers/sanjose-usa/",
+    "category": "Networking companies",
+    "discovery": "manual",
+    "priority": "high"
+  },
+  {
+    "name": "Google Careers",
+    "url": "https://www.google.com/about/careers/applications/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "IBM Careers",
+    "url": "https://www.ibm.com/in-en/careers/search",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Accenture Careers",
+    "url": "https://www.accenture.com/in-en/careers",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "TCS iBegin",
+    "url": "https://ibegin.tcsapps.com/candidate/next/en-IN/login",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "TCS NextStep",
+    "url": "https://nextstep.tcs.com/campus/#/homePage",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "TCS Entry Level",
+    "url": "https://www.tcs.com/careers/india/entry-level",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Infosys Careers",
+    "url": "https://career.infosys.com/joblist?countrycode=IN&companyhiringtype=IL",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Infosys Graduates",
+    "url": "https://www.infosys.com/careers/graduates.html",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Wipro Careers",
+    "url": "https://careers.wipro.com/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Wipro Early Careers",
+    "url": "https://careers.wipro.com/content/Early-Careers/?locale=en_US",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "HCLTech",
+    "url": "https://careers.hcltech.com/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Cognizant India",
+    "url": "https://careers.cognizant.com/india-en/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Capgemini India",
+    "url": "https://www.capgemini.com/in-en/careers/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Tech Mahindra",
+    "url": "https://www.techmahindra.com/careers/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "L&T Careers",
+    "url": "https://larsentoubrocareers.peoplestrong.com/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Microsoft Careers",
+    "url": "https://careers.microsoft.com/v2/global/en/home.html",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Amazon Jobs",
+    "url": "https://amazon.jobs/en/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Oracle Careers",
+    "url": "https://www.oracle.com/in/careers/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Nagarro Careers",
+    "url": "https://www.nagarro.com/en/careers/job-search?country=japan",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Genpact Careers",
+    "url": "https://www.genpact.com/careers/campus",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Ericsson Careers",
+    "url": "https://jobs.ericsson.com/careers?query=internship&location=india",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Equinix Careers",
+    "url": "https://careers.equinix.com/jobs/search?page=1&country_codes%5B%5D=IN",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Verint Careers",
+    "url": "https://fa-epcb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Shell Careers",
+    "url": "https://shell.wd3.myworkdayjobs.com/Proactive",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "MountBlue",
+    "url": "https://careers.mountblue.io/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Foresite Cybersecurity",
+    "url": "https://careers.foresite.com/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "EverData",
+    "url": "https://www.everdata.com/apply-now",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Automent",
+    "url": "https://automent.in/",
+    "category": "Technology employers",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Naukri",
+    "url": "https://www.naukri.com/mnjuser/homepage",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "LinkedIn Jobs",
+    "url": "https://www.linkedin.com/jobs/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Glassdoor India",
+    "url": "https://www.glassdoor.co.in/index.htm",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Instahyre",
+    "url": "https://www.instahyre.com/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Foundit India",
+    "url": "https://www.foundit.in/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Monster",
+    "url": "https://www.monster.com/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Cutshort",
+    "url": "https://cutshort.io/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Hirist",
+    "url": "https://www.hirist.tech/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Unstop",
+    "url": "https://unstop.com/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Apna",
+    "url": "https://apna.co/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Superset",
+    "url": "https://app.joinsuperset.com/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "ZigMe",
+    "url": "https://talent.zigme.in/",
+    "category": "Job portals",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Salary.com",
+    "url": "https://www.salary.com/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "Payscale",
+    "url": "https://www.payscale.com/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "TCS iON NQT",
+    "url": "https://www.tcsion.com/hub/national-qualifier-test/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "TCS NQT Careers",
+    "url": "https://www.tcs.com/careers/india/tcs-fresher-hiring-nqt-batch-2025",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "TCS NQT Practice - TakeUForward",
+    "url": "https://takeuforward.org/interviews/tcs-nqt-coding-sheet-tcs-coding-questions/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "IndiaBIX Aptitude",
+    "url": "https://www.indiabix.com/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "GFG Aptitude",
+    "url": "https://www.geeksforgeeks.org/aptitude-questions-and-answers/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "PrepInsta TCS Aptitude",
+    "url": "https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/",
+    "category": "Career resources",
+    "discovery": "manual",
+    "priority": "standard"
+  },
+  {
+    "name": "NETGEAR (ATS board)",
+    "url": "https://jobs.ashbyhq.com/netgear",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  },
+  {
+    "name": "Vultr",
+    "url": "https://jobs.ashbyhq.com/vultr",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  },
+  {
+    "name": "Skylo Technologies",
+    "url": "https://jobs.ashbyhq.com/skylo",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  },
+  {
+    "name": "G2",
+    "url": "https://jobs.ashbyhq.com/G2",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  },
+  {
+    "name": "Netspend",
+    "url": "https://jobs.ashbyhq.com/Netspend-Careers-Page",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  },
+  {
+    "name": "Cloudflare",
+    "url": "https://boards.greenhouse.io/cloudflare",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  },
+  {
+    "name": "GitLab",
+    "url": "https://boards.greenhouse.io/gitlab",
+    "category": "ATS monitored boards",
+    "discovery": "api",
+    "priority": "high"
+  }
+]

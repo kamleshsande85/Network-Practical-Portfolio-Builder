@@ -1,0 +1,8 @@
+{
+  "firstName": "Example",
+  "lastName": "Candidate",
+  "email": "example@example.com",
+  "phone": "",
+  "targetRole": "Network Engineer L1",
+  "skills": "Routing and Switching, OSPF, VLAN, Troubleshooting"
+}
