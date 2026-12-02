@@ -1,37 +1,44 @@
-# Network Career Agent — Public Source Directory
+# Network Career Agent — Public Network Job Discovery Project
 
-A **local-first, approval-gated** job search and application tracking project focused on Network Engineering, NOC and Network Support roles.
+A **local-only, approval-first** job discovery and application tracking tool. Built for Network Engineer, NOC Engineer, Network Support, and related support roles.
 
-## Company career source directory
+## What is published here
 
-This directory contains **72 employer, job-portal and career-resource links**, based on a user-supplied collection.
+- [app.py](app.py): a **runnable self-contained Python 3** local web dashboard with SQLite tracker, 75% heuristic matching, human approval, and read-only discovery from seven configured public ATS boards.
+- [career_sources.json](career_sources.json): **72 curated career URLs** organized into networking companies, technology employers, job portals, career resources, and ATS-monitored boards.
+- [profile.example.json](profile.example.json): generic sample profile, **not** the maintainer's personal data.
+- [SECURITY.md](SECURITY.md): privacy and use restrictions.
 
-- **7 public ATS boards** are configured for automated read-only discovery in the local app (Ashby/Greenhouse).
-- **65 other entries** are links for manual review. They are **not** automatically scraped.
-- Matching threshold: **75%**; role priorities: Network/NOC 60%, network/infrastructure support 25%, general IT support 15%.
-- Human approval is required before application preparation. **No auto-submission.**
+This is a **compact public edition**. The separate v0.4 downloadable source archive contains the larger dashboard and Firefox extension. The complete original v0.3/v0.4 private application and personal data are **not** published here.
 
-## Getting started
+## Quick start (Linux / Firefox)
 
-1. Download the full privacy-sanitized source release and extract it to a private local directory.
-2. Run `./start.sh`; open `http://127.0.0.1:8765` in Firefox.
-3. In the dashboard, open **Career sources** to browse the companies in `config/career_sources.json`.
-4. Select **Find jobs automatically** to scan only the supported public ATS boards.
-5. Review shortlisted jobs, approve suitable roles, and use the optional Firefox extension to populate supported form fields.
+Requires Python 3; no third-party Python dependencies.
 
-## Repo contents and current publication scope
+```bash
+# From this folder in a clone of the repository:
+python3 app.py
+```
 
-- `career_sources.json`: full public company/portal URL catalog.
-- `SECURITY.md`: safe publication checklist.
-- `profile.example.json`: generic example profile.
-- The **full executable application source release is distributed separately as a ZIP**. This directory is the public catalog and documentation, not a claim that every source is automatically scanned.
+Then open **http://127.0.0.1:8765** in Firefox. On the **Career sources** tab, search by employer. The **Find jobs now** action checks *only* the seven configured public ATS feeds; career-link entries are **not** automatically scraped.
 
-## Privacy
+Jobs with an estimated match score of at least **75/100** are stored in `data/jobs.sqlite3`, which is created locally. The application records approval but **never uploads a resume or submits any application**.
 
-Never commit any real `data/profile.json`, resumes, `data/jobs.sqlite3`, exported application JSON, cookies, authentication tokens or contact lists. Real personal data is not included in this public directory.
+### Configured read-only ATS boards
 
-## Source reliability
+NETGEAR, Vultr, Skylo Technologies, G2, Netspend, Cloudflare and GitLab. Individual boards may become unavailable or change their publishing format; live fetch success and job availability have not been independently verified.
 
-User-supplied links are not individually verified as current job postings. Company URLs can change. Do not automate restricted job portals, login flows, CAPTCHA challenges, or job submissions.
+### Career directory categories
 
-Maintainer: [Network Engineering portfolio](https://github.com/kamleshsande85).
+Networking companies (including NTT DATA, Microland, Kyndryl, Tata Communications, Jio, Cisco, Arista, HPE/Juniper); large technology employers (IBM, TCS, Infosys, Wipro, Accenture, HCLTech); job portals (Naukri, LinkedIn, Foundit, Instahyre, Glassdoor, Hirist); and job-search references.
+
+## Safety and scope
+
+- **No passwords, login automation, CAPTCHA bypass, website scraping, or autonomous application submission**.
+- The directory is a collection of user-provided links, **not** confirmation that every site has jobs today.
+- Existing tracked application data stays on the local machine.
+- Do not commit real resumes, full names/phone numbers, credentials, `data/jobs.sqlite3`, or profile exports.
+- The suggested 60% Network/NOC, 25% Network/Infrastructure Support, 15% IT Support mix is a **career priority**, not an enforced job application quota.
+- Fit scoring is heuristic and requires human verification.
+
+Maintained as part of the [Network Engineering project portfolio](https://github.com/kamleshsande85/Network-Practical-Portfolio-Builder).
